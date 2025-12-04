@@ -1,0 +1,10 @@
+name: taiwan_presidential_election_2024
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas=2.3.3
+  - openpyxl=3.1.5
+  - sqlite=3.51
+  - pip:
+    - gradio==5.49.1
